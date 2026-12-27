@@ -1,6 +1,6 @@
 {
 	"name": "@pluxum/plugin-guestbook",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"description": "A guestbook module for Pluxum: members leave a line on a page of their own, and the home page shows the latest ones.",
 	"license": "AGPL-3.0-only",
 	"repository": {
