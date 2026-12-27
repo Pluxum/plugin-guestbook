@@ -1,7 +1,7 @@
 {
 	"name": "@pluxum/plugin-guestbook",
-	"version": "0.1.1",
-	"description": "A guestbook for Pluxum: members leave a line on a page of their own, and the home page shows the latest ones.",
+	"version": "0.1.2",
+	"description": "A guestbook module for Pluxum: members leave a line on a page of their own, and the home page shows the latest ones.",
 	"license": "AGPL-3.0-only",
 	"repository": {
 		"type": "git",

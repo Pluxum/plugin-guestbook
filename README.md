@@ -1,7 +1,7 @@
 # Guestbook for Pluxum
 
-An example [Pluxum](https://github.com/Pluxum/pluxum) plugin: members leave a line at `/guestbook`,
-and the home page shows the latest three. It is small, but uses each part a plugin can have:
+An example [Pluxum](https://github.com/Pluxum/pluxum) module: members leave a line at `/guestbook`,
+and the home page shows the latest three. It is small, but uses each part a module can have:
 
 | Part            | Where                                                            |
 | --------------- | ---------------------------------------------------------------- |
@@ -13,11 +13,15 @@ and the home page shows the latest three. It is small, but uses each part a plug
 
 ## Install
 
-In Pluxum, open **Admin → Plugins → Install plugin** and enter `@pluxum/plugin-guestbook`.
+In Pluxum, open **Admin → Modules → Add module**. Pick Guestbook from the
+[Module Catalog](https://pluxum.dev/plugins), or use **Install by package name** and enter
+`@pluxum/plugin-guestbook`.
 
 Uninstalling removes the code and keeps the entries. When an account is removed, its entries go too.
 
 ## Develop
+
+The guide to writing a module is at [pluxum.dev/docs/plugins](https://pluxum.dev/docs/plugins).
 
 ```sh
 pnpm install
@@ -26,8 +30,8 @@ pnpm test    # real runtime and migration, in-memory database, stand-ins for the
 pnpm build   # writes dist/ and fills in the `pluxum` block of package.json
 ```
 
-- Everything the plugin imports is bundled, except the modules the host shares (`@pluxum/sdk`, React,
-  `@pluxum/ui`, Drizzle and a few more), so all dependencies are `devDependencies`.
+- Everything the module imports is bundled, except the dependencies the host shares (`@pluxum/sdk`,
+  React, `@pluxum/ui`, Drizzle and a few more), so all of them are `devDependencies`.
 - `import type {} from '@pluxum/sdk/forum'` gives the injected `forum` and `api` services their types.
 - Never change a migration that has been released; add a new file.
 
@@ -36,7 +40,7 @@ pnpm build   # writes dist/ and fills in the `pluxum` block of package.json
 Set the new version in `package.json`, commit it, then push a tag of the same version:
 
 ```sh
-git tag v0.1.0 && git push origin v0.1.0
+git tag v0.1.2 && git push origin v0.1.2
 ```
 
 `.github/workflows/release.yml` publishes it to npm through trusted publishing.
