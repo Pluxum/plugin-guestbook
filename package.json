@@ -49,7 +49,8 @@
 		"engine": "^1.0.0",
 		"title": {
 			"zh-CN": "留言板",
-			"en": "Guestbook"
+			"en": "Guestbook",
+			"pt-PT": "Livro de visitas"
 		},
 		"capabilities": {
 			"slots": [

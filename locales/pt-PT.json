@@ -1,0 +1,17 @@
+{
+	"messages": {
+		"guestbook.title": "Livro de visitas",
+		"guestbook.about": "De passagem? Deixe uma mensagem.",
+		"guestbook.empty": "Ainda ninguém assinou",
+		"guestbook.open": "Abrir o livro de visitas",
+		"guestbook.login": "Inicie sessão para deixar uma mensagem.",
+		"guestbook.field": "A sua mensagem",
+		"guestbook.sign": "Assinar",
+		"guestbook.remove": "Remover entrada",
+		"guestbook.remove_confirm": "Remover esta entrada do livro de visitas?",
+		"guestbook.blank": "Escreva primeiro uma mensagem.",
+		"guestbook.loading": "A carregar…",
+		"guestbook.load_failed": "De momento não é possível carregar as entradas.",
+		"guestbook.gone": "Utilizador removido"
+	}
+}
